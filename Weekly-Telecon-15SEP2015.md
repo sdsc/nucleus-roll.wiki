@@ -1,4 +1,12 @@
 ## Attendees ##
+ 
+ * Rick
+ * Mahidhar
+ * Trevor
+ * Phil
+ * Gregor
+ * Fugang
+ * Dima
 
 ## Agenda ##
 
