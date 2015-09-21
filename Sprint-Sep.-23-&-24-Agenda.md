@@ -23,28 +23,28 @@ This time is being setting aside for working (coding, testing, etc.). Goals and 
 
 ### Wednesday, Sep. 23
 
-| Start      | End        | Topic                  | Lead, Participants |
-| ---------- | ---------- | ---------------------- | ------------------ |
-| 8:30 a.m.  | 9:00 a.m.  | Coffee & Introductions | All                |
-| 9:00 a.m.  | 10:00 a.m. | Background             | Phil, Rick         |
-| 10:00 a.m. | 11:00 a.m. | Demo & Tutorial        | Trevor, Dima       |
-| 11:00 a.m. | 12:00 p.m. | OSG Use Case | Edgar, Terrence from OSG-CMS |
-| 12:00 p.m. | 1:00 p.m. | Lunch | All|
-| 1:00 p.m. | 2:00 p.m. | Development Process | Rick, Trevor |
-| 2:00 p.m. | 3:00 p.m. | Meet & Greet | SDSC Comet Team |
-| 3:00 p.m. | 4:00 p.m. | Architecture & API Design | Rick, All |
-| 4:00 p.m. | Dinner | Hacking | Teams |
-| Dinner | TBD | Hacking | Teams |
+| Start      | End         | Topic                  | Lead, Participants | Slides |
+| ---------- | ----------- | ---------------------- | ------------------ | ------ |
+| 8:30 a.m.  | 9:00 a.m.   | Coffee & Introductions | All                | |
+| 9:00 a.m.  | 10:00 a.m.  | Background             | Phil, Rick         | |
+| 10:00 a.m. | 11:00 a.m.  | Demo & Tutorial        | Trevor, Dima       | |
+| 11:00 a.m. | 12:00 p.m.  | OSG Use Case | Edgar, Terrence from OSG-CMS | |
+| 12:00 p.m. | 1:00 p.m.   | Lunch | All| |
+| 1:00 p.m. | 2:00 p.m. | Development Process | Rick, Trevor | |
+| 2:00 p.m. | 3:00 p.m. | Meet & Greet | SDSC Comet Team | |
+| 3:00 p.m. | 4:00 p.m. | Architecture & API Design | Rick, All | |
+| 4:00 p.m. | Dinner | Hacking | Teams | |
+| Dinner | TBD | Hacking | Teams | |
 
 ### Thursday, Sep. 24
 
-| Start      | End        | Topic                  | Lead, Participants |
-| ---------- | ---------- | ---------------------- | ------------------ |
-| 8:30 a.m.  | 9:00 a.m.  | Coffee | All                |
-| 9:00 a.m.  | 10:00 a.m. | Status Upate             | Rick, Teams         |
-| 10:00 a.m. | 11:00 a.m. | Hacking   | Teams       |
-| 11:00 a.m. | 12:00 p.m. | Security | Scott Sakai |
-| 12:00 p.m. | 1:00 p.m. | Lunch | All|
-| 1:00 p.m. | 4:00 p.m. | Hacking | Teams |
-| 4:00 p.m. | Dinner | Hacking | Teams |
-| Dinner | TBD | Hacking | Teams |
+| Start      | End        | Topic                  | Lead, Participants | Slides |
+| ---------- | ---------- | ---------------------- | ------------------ | ------ |
+| 8:30 a.m.  | 9:00 a.m.  | Coffee | All                | |
+| 9:00 a.m.  | 10:00 a.m. | Status Upate             | Rick, Teams         | |
+| 10:00 a.m. | 11:00 a.m. | Hacking   | Teams       | |
+| 11:00 a.m. | 12:00 p.m. | Security | Scott Sakai | |
+| 12:00 p.m. | 1:00 p.m. | Lunch | All| |
+| 1:00 p.m. | 4:00 p.m. | Hacking | Teams | |
+| 4:00 p.m. | Dinner | Hacking | Teams | |
+| Dinner | TBD | Hacking | Teams | |
