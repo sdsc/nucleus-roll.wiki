@@ -1,6 +1,7 @@
 ## Goals
 
 * Build personal connections between the IU and SDSC members of the Comet team working on virtual cluster.
+* Document roles and processes for supporting virtual clusters.
 * Finish draft of virtual cluster infrastructure architecture.
 * Development initial implementations of the virtual cluster API.
 * Lay down timeline and roadmap for remainder of development and deployment.
