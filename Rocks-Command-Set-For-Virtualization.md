@@ -1,5 +1,3 @@
-# ROCKS COMMAND SET FOR VIRTUALIZATION
-
 ## Reference...
 
 Some text in this document is taken directly from the [KVM Roll User Guide](http://central6.rocksclusters.org/roll-documentation/kvm/6.2).
