@@ -148,6 +148,22 @@ Create a VM slice on a physical node. This command will configure a VM and
 install it. This can be used for the initial setup of a VM or to reconfigure an
 existing VM.
 
+NOTE: *reconfigure* appears to be broken
+
+```
+# /opt/rocks/bin/rocks add host vm comet-01-72 name='vm-compute-01-72' membership='compute'
+added VM vm-compute-01-72 on physical node comet-01-72
+
+# /opt/rocks/bin/rocks list host vm vm-compute-01-72 state=true
+SLICE MEM   CPUS MAC               HOST        VIRT-TYPE
+0     1024  1    ca:5f:a8:00:00:11 comet-01-72 hvm
+
+# /opt/rocks/bin/rocks create host vm vm-compute-01-72 mem='4096' cpus='24'
+
+# /opt/rocks/bin/rocks list host vm vm-compute-01-72 state=true
+SLICE MEM   CPUS MAC               HOST        VIRT-TYPE
+0     1024  1    ca:5f:a8:00:00:11 comet-01-72 hvm
+```
 
 ### rocks dump host vm
 
