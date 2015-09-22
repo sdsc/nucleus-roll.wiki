@@ -461,3 +461,64 @@ See...
 ```
 /opt/rocks/lib/python2.6/site-packages/rocks/db/vmextend.py
 ```
+
+## Rocks DB VM related tables
+
+```
+# /opt/rocks/mysql/bin/mysql --defaults-extra-file=/root/.rocks.my.cnf \
+	-u root cluster \
+	-e "select * from clusters; select * from vm_nodes; select * from vm_disks;"
+/opt/rocks/mysql/bin/mysql: Unknown OS character set 'ISO-8859-15'.
+/opt/rocks/mysql/bin/mysql: Switching to the default character set 'latin1'.
++--------------+--------+-----------+
+| cluster_name | vlanid | node_name |
++--------------+--------+-----------+
+| vc1          |   1131 | vc1       |
+| vc1          |   1131 | vm-vc1-0  |
+| vc1          |   1131 | vm-vc1-1  |
+| vc1          |   1131 | vm-vc1-2  |
+| vc2          |   1132 | vc2       |
+| vc2          |   1132 | vm-vc2-0  |
+| vc2          |   1132 | vm-vc2-1  |
+| vc2          |   1132 | vm-vc2-2  |
+| vc3          |   1133 | vc3       |
+| vc3          |   1133 | vm-vc3-0  |
+| vc3          |   1133 | vm-vc3-1  |
+| vc3          |   1133 | vm-vc3-2  |
+| nucleus      |   1136 | nucleus   |
++--------------+--------+-----------+
++-----+----------+------+------+-------+-----------+------------------------------------------------------+
+| ID  | PhysNode | Node | Mem  | Slice | Virt_Type | cdrom_path                                           |
++-----+----------+------+------+-------+-----------+------------------------------------------------------+
+|  83 |       74 |  159 | 1024 |     0 | hvm       |                                                      |
+|  84 |        2 |  160 | 1024 |     0 | hvm       |                                                      |
+|  85 |        3 |  161 | 1024 |     0 | hvm       |                                                      |
+|  86 |        4 |  162 | 1024 |     0 | hvm       |                                                      |
+|  91 |       74 |  167 | 1024 |     0 | hvm       |                                                      |
+|  92 |        5 |  168 | 1024 |     0 | hvm       |                                                      |
+|  93 |        6 |  169 | 1024 |     0 | hvm       |                                                      |
+|  94 |        7 |  170 | 1024 |     0 | hvm       |                                                      |
+|  95 |       74 |  171 | 1024 |     0 | hvm       | /state/partition1/isos/kernel-6.2-0.x86_64.disk1.iso |
+|  96 |        8 |  172 | 1024 |     0 | hvm       |                                                      |
+|  97 |        9 |  173 | 1024 |     0 | hvm       |                                                      |
+|  98 |       10 |  174 | 1024 |     0 | hvm       |                                                      |
+| 100 |       74 |  176 | 4096 |     0 | hvm       |                                                      |
++-----+----------+------+------+-------+-----------+------------------------------------------------------+
++-----+---------+----------+-----------------------------+--------------+--------+--------+------+
+| ID  | Vm_Node | VBD_Type | Prefix                      | Name         | Device | Mode   | Size |
++-----+---------+----------+-----------------------------+--------------+--------+--------+------+
+|  83 |      83 | file     | /state/partition1/kvm/disks | vc1.vda      | vda    | virtio |   36 |
+|  84 |      84 | file     | /scratch/kvm/disks          | vm-vc1-0.vda | vda    | virtio |   36 |
+|  85 |      85 | file     | /scratch/kvm/disks          | vm-vc1-1.vda | vda    | virtio |   36 |
+|  86 |      86 | file     | /scratch/kvm/disks          | vm-vc1-2.vda | vda    | virtio |   36 |
+|  91 |      91 | file     | /state/partition1/kvm/disks | vc2.vda      | vda    | virtio |   36 |
+|  92 |      92 | file     | /scratch/kvm/disks          | vm-vc2-0.vda | vda    | virtio |   36 |
+|  93 |      93 | file     | /scratch/kvm/disks          | vm-vc2-1.vda | vda    | virtio |   36 |
+|  94 |      94 | file     | /scratch/kvm/disks          | vm-vc2-2.vda | vda    | virtio |   36 |
+|  95 |      95 | file     | /state/partition1/kvm/disks | vc3.vda      | vda    | virtio |   36 |
+|  96 |      96 | file     | /scratch/kvm/disks          | vm-vc3-0.vda | vda    | virtio |   36 |
+|  97 |      97 | file     | /scratch/kvm/disks          | vm-vc3-1.vda | vda    | virtio |   36 |
+|  98 |      98 | file     | /scratch/kvm/disks          | vm-vc3-2.vda | vda    | virtio |   36 |
+| 100 |     100 | file     | /state/partition1/kvm/disks | nucleus.vda  | vda    | virtio |   36 |
++-----+---------+----------+-----------------------------+--------------+--------+--------+------+
+```
