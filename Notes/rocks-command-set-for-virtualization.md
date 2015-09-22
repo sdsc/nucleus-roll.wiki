@@ -32,8 +32,8 @@ Syncing Network Configuration -->
 #### Requirements...
 
 - Supply a non-colliding VLAN id (not checked)
-- Supply fe_name & fe_container with cluster-naming='t'
-- Supply valid container-names (not checked)
+- Supply `<fe_name>` & `<fe_container>` with `cluster-naming='true'`
+- Supply valid `<container_hosts>` (not checked)
 
 #### What it does...
 
@@ -77,8 +77,8 @@ We could(should?) add support for this in Rocks KVM roll.
 
 ### rocks list cluster
 
-Lists a cluster, that is, for each frontend, all nodes that are associated with that frontend are listed.
-
+Lists a cluster, that is, for each frontend, all nodes that are associated with
+that frontend are listed.
 ```
 # /opt/rocks/bin/rocks list cluster vc1 status=true
 FRONTEND CLIENT NODES TYPE STATUS
@@ -112,14 +112,18 @@ comet-ln1 returned error code 256
 ```
 
 
-- Supply a valid <fe_name> (checked)
-- Queries rocksdb for all <virt_nodes> for <fe_name>, their related <phys_nodes> and all tap devices on those <phys_nodes> used by cluster <virt_nodes> + <fe_name>
-	- for each tap device on the each phys_node
-	  - rocks remove host interface <phys_node> vlan<vlan_id>
-    - rocks remove host <virt_nodes> + <fe_name>
-    - rocks sync host network <phys_nodes> + <fe_container>
-    - rocks sync config
+- Supply a valid `<fe_name>` (checked)
+- Queries rocksdb for all `<virt_nodes>` for `<fe_name>`, their related
+  `<phys_nodes>` and all tap devices on those `<phys_nodes>` used by cluster
+  `<virt_nodes> + <fe_name>`
+- For each tap device on the each `phys_node`...
 
+```
+# /opt/rocks/bin/rocks remove host interface <phys_node> vlan<vlan_id>
+# /opt/rocks/bin/rocks remove host <virt_nodes> + <fe_name>
+# /opt/rocks/bin/rocks sync host network <phys_nodes> + <fe_container>
+# /opt/rocks/bin/rocks sync config
+```
 
 ### rocks set cluster power
 
