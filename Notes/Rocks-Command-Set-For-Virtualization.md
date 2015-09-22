@@ -1,6 +1,9 @@
 ## Reference...
 
-Some text in this document is taken directly from the [KVM Roll User Guide](http://central6.rocksclusters.org/roll-documentation/kvm/6.2).
+Some text in this document is taken directly from the following sources...
+
+- [KVM Roll User Guide](http://central6.rocksclusters.org/roll-documentation/kvm/6.2).
+- [Image Storage Roll User Guide](http://img-storage.readthedocs.org/en/latest/index.html)
 
 ## Cluster Commands
 
