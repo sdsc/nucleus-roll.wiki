@@ -425,23 +425,37 @@ report host vm config
 
 ### rocks dump host vm
 
+See...
+```
 /opt/rocks/lib/python2.6/site-packages/rocks/commands/dump/plugin_host_vm_nas.py
 /opt/rocks/lib/python2.6/site-packages/rocks/commands/dump/plugin_host_vm.py
+```
 
 ### rocks remove host vm
 
+See...
+```
 /opt/rocks/lib/python2.6/site-packages/rocks/commands/remove/host/plugin_vm.py
+```
 
 ### rocks start host vm
 
+See...
+```
 /opt/rocks/lib/python2.6/site-packages/rocks/commands/start/host/vm/plugin_allocate.py
 /opt/rocks/lib/python2.6/site-packages/rocks/commands/start/host/vm/plugin_preboot_discargecache.py
+```
 
 ### rocks stop host vm
 
+See...
+```
 /opt/rocks/lib/python2.6/site-packages/rocks/commands/stop/host/vm/plugin_disallocate.py
-
+```
 
 ## /opt/rocks/bin/rocks DB Extentions for VM
 
-See... `/opt/rocks/lib/python2.6/site-packages/rocks/db/vmextend.py`
+See...
+```
+/opt/rocks/lib/python2.6/site-packages/rocks/db/vmextend.py
+```
