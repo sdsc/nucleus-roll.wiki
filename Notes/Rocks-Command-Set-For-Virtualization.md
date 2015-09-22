@@ -114,7 +114,7 @@ comet-ln1 returned error code 256
 - Queries rocksdb for all `<virt_nodes>` for `<fe_name>`, their related
   `<phys_nodes>` and all tap devices on those `<phys_nodes>` used by cluster
   `<virt_nodes> + <fe_name>`
-- For each tap device on the each `phys_node`...
+- For each tap device on each `<phys_node>`...
 
 ```
 # /opt/rocks/bin/rocks remove host interface <phys_node> vlan<vlan_id>
