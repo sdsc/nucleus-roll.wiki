@@ -2,7 +2,7 @@ Development on Nucleus and Comet's virtualized cluster capability is lightweight
 
 ## Issues
 
-Generally, [issues](https://github.com/sdsc/nucleus-roll/issues) will broken into two categories, [enhancements](https://github.com/sdsc/nucleus-roll/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement) and [bugs](https://github.com/sdsc/nucleus-roll/issues?q=is%3Aopen+is%3Aissue+label%3Abug). Bugs are self-explanatory and enhancements are the features required to complete Nucleus.
+Generally, [issues](/sdsc/nucleus-roll/issues) will broken into two categories, [enhancements](https://github.com/sdsc/nucleus-roll/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement) and [bugs](https://github.com/sdsc/nucleus-roll/issues?q=is%3Aopen+is%3Aissue+label%3Abug). Bugs are self-explanatory and enhancements are the features required to complete Nucleus.
 
 ## Milestones
 
