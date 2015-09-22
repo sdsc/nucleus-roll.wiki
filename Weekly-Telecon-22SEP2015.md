@@ -8,6 +8,8 @@
 
  * IU visit
  * Hardware status
+  - Dev cluster and tagged VLANs up
+  - VM on login container set aside for Nucleus
  * Development process
  * Software containers & components
   - AMQP for asynchronous actions, possibly HTTP for synchronous GET statuses
