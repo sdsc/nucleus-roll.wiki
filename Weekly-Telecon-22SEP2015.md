@@ -1,8 +1,6 @@
 ## Attendees ##
  
  * Rick
- * Mahidhar
- * Trevor
  * Phil
  * Dima
 
@@ -12,7 +10,10 @@
  * Hardware status
  * Development process
  * Software containers & components
+  - AMQP for asynchronous actions, possibly HTTP for synchronous GET statuses
  * API design
+  - Dima has notes  
  * Storage Roll
+  - should be ready today
 
 ## Action Items ##
