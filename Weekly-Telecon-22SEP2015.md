@@ -3,6 +3,7 @@
  * Rick
  * Phil
  * Dima
+ * Christopher
 
 ## Agenda ##
 
