@@ -133,8 +133,14 @@ will *not* affect a virtual frontend.
 
 ### rocks add host vm
 
-- Add a VM specification to the database.
+Add a VM specification to the database.
 
+```
+# /opt/rocks/bin/rocks add host vm comet-01-25 name='vm-img-stor-0' \
+	disk='phy:/dev/mapper/vm-img-stor-0-vol-snap,vda,virtio' \
+	disksize='36' mem='1024' virt-type='hvm' cpus='1' membership='hosted vm'
+added VM vm-img-stor-0 on physical node comet-01-25
+```
 
 ### rocks create host vm
 
@@ -190,6 +196,20 @@ SLICE MEM   CPUS MAC               HOST        VIRT-TYPE STATUS
 # /opt/rocks/bin/rocks list host vm vm-vc1-2 status=true
 SLICE MEM   CPUS MAC               HOST        VIRT-TYPE STATUS
 0     1024  4    ca:5f:a8:00:00:04 comet-01-03 hvm       paused
+```
+
+### rocks remove host
+
+```
+# /opt/rocks/bin/rocks list host vm vm-img-stor-0 status=true
+SLICE MEM   CPUS MAC               HOST        VIRT-TYPE STATUS
+0     1024  1    ca:5f:a8:00:00:11 comet-01-25 hvm       nostate
+
+# /opt/rocks/bin/rocks remove host vm-img-stor-0
+
+# /opt/rocks/bin/rocks list host vm-img-stor-0
+Error: cannot resolve host "vm-img-stor-0"
+[host]...
 ```
 
 ### rocks remove host vm
