@@ -195,6 +195,16 @@ vm-vc1-1: 0     1024  4    ca:5f:a8:00:00:03 comet-01-02 hvm       active
 vm-vc1-2: 0     1024  4    ca:5f:a8:00:00:04 comet-01-03 hvm       active
 ```
 
+### rocks list host vm nas
+
+Lists the nas of each vm
+
+```
+# rocks list host vm nas vm-img-stor-0
+NAS              ZPOOL
+comet-image-32-6 tank
+```
+
 ### rocks move host vm
 
 Move a VM from its current physical node to another.
@@ -358,6 +368,20 @@ vm-vc1-2: 0     1024  4    ca:5f:a8:00:00:04 comet-01-03 hvm       nostate
 
 Change the VM configuration for a specific VM.
 
+### rocks set host vm nas
+
+Set the external nas used by a virtual host for its disk
+
+```
+# /opt/rocks/bin/rocks add host vm comet-01-72 name='vm-compute-01-72' membership='compute'
+added VM vm-compute-01-72 on physical node comet-01-72
+
+# /opt/rocks/bin/rocks set host vm nas vm-compute-01-72 nas=comet-image-32-6 zpool=tank
+
+# /opt/rocks/bin/rocks list host vm nas vm-compute-01-72
+NAS              ZPOOL
+comet-image-32-6 tank
+```
 
 ### rocks set host vm cdrom
 
