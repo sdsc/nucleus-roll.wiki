@@ -28,7 +28,7 @@ This time is being setting aside for working (coding, testing, etc.). Goals and 
 | ---------- | ----------- | ---------------------- | ------------------ | ------ |
 | 8:30 a.m.  | 9:00 a.m.   | Coffee & Introductions | All                | |
 | 9:00 a.m.  | 10:00 a.m.  | Background             | Phil, Rick         | [Slides](http://users.sdsc.edu/~rpwagner/CometAgendaBackground.pdf) |
-| 10:00 a.m. | 11:00 a.m.  | Demo & Tutorial        | Trevor, Dima       | |
+| 10:00 a.m. | 11:00 a.m.  | Demo & Tutorial        | Trevor, Dima       | [Slides](https://cloudup.com/cju8SQEC01F) |
 | 11:00 a.m. | 12:00 p.m.  | OSG Use Case | Edgar, Terrence from OSG-CMS | |
 | 12:00 p.m. | 1:00 p.m.   | Lunch | All| |
 | 1:00 p.m. | 2:00 p.m. | Development Process | Rick, Trevor | |
