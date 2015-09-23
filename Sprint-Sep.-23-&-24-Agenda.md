@@ -42,7 +42,7 @@ This time is being setting aside for working (coding, testing, etc.). Goals and 
 | Start      | End        | Topic                  | Lead, Participants | Slides |
 | ---------- | ---------- | ---------------------- | ------------------ | ------ |
 | 8:30 a.m.  | 9:00 a.m.  | Coffee | All                | |
-| 9:00 a.m.  | 10:00 a.m. | Status Upate             | Rick, Teams         | |
+| 9:00 a.m.  | 10:00 a.m. | Status Update             | Rick, Teams         | |
 | 10:00 a.m. | 11:00 a.m. | Hacking   | Teams       | |
 | 11:00 a.m. | 12:00 p.m. | Security | Scott Sakai | |
 | 12:00 p.m. | 1:00 p.m. | Lunch | All| |
