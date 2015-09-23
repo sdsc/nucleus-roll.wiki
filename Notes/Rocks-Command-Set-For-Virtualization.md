@@ -4,8 +4,8 @@
 
 Some text in this document is taken directly from the following sources...
 
--[KVM Roll User Guide](http://central6.rocksclusters.org/roll-documentation/kvm/6.2).
--[Image Storage Roll User Guide](http://img-storage.readthedocs.org/en/latest/index.html)
+-   [KVM Roll User Guide](http://central6.rocksclusters.org/roll-documentation/kvm/6.2)
+-   [Image Storage Roll User Guide](http://img-storage.readthedocs.org/en/latest/index.html)
 
 ## Cluster Commands
 
@@ -34,9 +34,9 @@ Syncing Network Configuration -->
 
 #### Requirements
 
--Supply a non-colliding VLAN id (not checked)
--Supply `<fe_name>` & `<fe_container>` with `cluster-naming='true'`
--Supply valid `<container_hosts>` (not checked)
+-   Supply a non-colliding VLAN id (not checked)
+-   Supply `<fe_name>` & `<fe_container>` with `cluster-naming='true'`
+-   Supply valid `<container_hosts>` (not checked)
 
 #### What it does
 
@@ -113,11 +113,16 @@ Error running: echo "/sbin/service network restart  > /dev/null 2>&1" |ssh -T -x
 comet-ln1 returned error code 256
 ```
 
--Supply a valid `<fe_name>` (checked)
--Queries rocksdb for all `<virt_nodes>` for `<fe_name>`, their related
-  `<phys_nodes>` and all tap devices on those `<phys_nodes>` used by cluster
-  `<virt_nodes> + <fe_name>`
--For each tap device on each `<phys_node>`...
+#### Requirements
+
+-   Supply a valid `<fe_name>` - checked
+
+#### What it does
+
+-   Queries the Rocks db for all `<virt_nodes>` for `<fe_name>`, their related
+`<phys_nodes>` and all tap devices on those `<phys_nodes>` used by cluster
+`<virt_nodes> + <fe_name>`
+-   For each tap device on each `<phys_node>`...
 
 ```shell
 # /opt/rocks/bin/rocks remove host interface <phys_node> vlan<vlan_id>
