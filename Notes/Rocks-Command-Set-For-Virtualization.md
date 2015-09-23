@@ -537,8 +537,8 @@ See...
 
 ```shell
 # /opt/rocks/mysql/bin/mysql --defaults-extra-file=/root/.rocks.my.cnf \
-    -u root cluster \
-    -e "select * from clusters; select * from vm_nodes; select * from vm_disks;"
+>     -u root cluster \
+>     -e "select * from clusters; select * from vm_nodes; select * from vm_disks;"
 /opt/rocks/mysql/bin/mysql: Unknown OS character set 'ISO-8859-15'.
 /opt/rocks/mysql/bin/mysql: Switching to the default character set 'latin1'.
 +--------------+--------+-----------+
@@ -574,22 +574,26 @@ See...
 |  97 |        9 |  173 | 1024 |     0 | hvm       |                                                      |
 |  98 |       10 |  174 | 1024 |     0 | hvm       |                                                      |
 | 100 |       74 |  176 | 4096 |     0 | hvm       |                                                      |
+| 112 |       26 |  188 | 1024 |     0 | hvm       |                                                      |
+| 113 |       73 |  189 | 1024 |     0 | hvm       |                                                      |
 +-----+----------+------+------+-------+-----------+------------------------------------------------------+
-+-----+---------+----------+-----------------------------+--------------+--------+--------+------+
-| ID  | Vm_Node | VBD_Type | Prefix                      | Name         | Device | Mode   | Size |
-+-----+---------+----------+-----------------------------+--------------+--------+--------+------+
-|  83 |      83 | file     | /state/partition1/kvm/disks | vc1.vda      | vda    | virtio |   36 |
-|  84 |      84 | file     | /scratch/kvm/disks          | vm-vc1-0.vda | vda    | virtio |   36 |
-|  85 |      85 | file     | /scratch/kvm/disks          | vm-vc1-1.vda | vda    | virtio |   36 |
-|  86 |      86 | file     | /scratch/kvm/disks          | vm-vc1-2.vda | vda    | virtio |   36 |
-|  91 |      91 | file     | /state/partition1/kvm/disks | vc2.vda      | vda    | virtio |   36 |
-|  92 |      92 | file     | /scratch/kvm/disks          | vm-vc2-0.vda | vda    | virtio |   36 |
-|  93 |      93 | file     | /scratch/kvm/disks          | vm-vc2-1.vda | vda    | virtio |   36 |
-|  94 |      94 | file     | /scratch/kvm/disks          | vm-vc2-2.vda | vda    | virtio |   36 |
-|  95 |      95 | file     | /state/partition1/kvm/disks | vc3.vda      | vda    | virtio |   36 |
-|  96 |      96 | file     | /scratch/kvm/disks          | vm-vc3-0.vda | vda    | virtio |   36 |
-|  97 |      97 | file     | /scratch/kvm/disks          | vm-vc3-1.vda | vda    | virtio |   36 |
-|  98 |      98 | file     | /scratch/kvm/disks          | vm-vc3-2.vda | vda    | virtio |   36 |
-| 100 |     100 | file     | /state/partition1/kvm/disks | nucleus.vda  | vda    | virtio |   36 |
-+-----+---------+----------+-----------------------------+--------------+--------+--------+------+
++-----+---------+----------+-----------------------------+------------------------+--------+--------+------+
+| ID  | Vm_Node | VBD_Type | Prefix                      | Name                   | Device | Mode   | Size |
++-----+---------+----------+-----------------------------+------------------------+--------+--------+------+
+|  83 |      83 | file     | /state/partition1/kvm/disks | vc1.vda                | vda    | virtio |   36 |
+|  84 |      84 | phy      | /dev/mapper                 | vm-vc1-0-vol-snap      | vda    | virtio |   36 |
+|  85 |      85 | phy      | /dev/mapper                 | vm-vc1-1-vol-snap      | vda    | virtio |   36 |
+|  86 |      86 | phy      | /dev/mapper                 | vm-vc1-2-vol-snap      | vda    | virtio |   36 |
+|  91 |      91 | file     | /state/partition1/kvm/disks | vc2.vda                | vda    | virtio |   36 |
+|  92 |      92 | file     | /scratch/kvm/disks          | vm-vc2-0.vda           | vda    | virtio |   36 |
+|  93 |      93 | file     | /scratch/kvm/disks          | vm-vc2-1.vda           | vda    | virtio |   36 |
+|  94 |      94 | file     | /scratch/kvm/disks          | vm-vc2-2.vda           | vda    | virtio |   36 |
+|  95 |      95 | file     | /state/partition1/kvm/disks | vc3.vda                | vda    | virtio |   36 |
+|  96 |      96 | file     | /scratch/kvm/disks          | vm-vc3-0.vda           | vda    | virtio |   36 |
+|  97 |      97 | file     | /scratch/kvm/disks          | vm-vc3-1.vda           | vda    | virtio |   36 |
+|  98 |      98 | file     | /scratch/kvm/disks          | vm-vc3-2.vda           | vda    | virtio |   36 |
+| 100 |     100 | file     | /state/partition1/kvm/disks | nucleus.vda            | vda    | virtio |   36 |
+| 112 |     112 | phy      | /dev/mapper                 | vm-img-stor-0-vol-snap | vda    | virtio |   36 |
+| 113 |     113 | file     | /kvm/disks                  | vm-compute-01-72.vda   | vda    | virtio |   36 |
++-----+---------+----------+-----------------------------+------------------------+--------+--------+------+
 ```
