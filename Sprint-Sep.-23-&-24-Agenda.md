@@ -49,3 +49,18 @@ This time is being setting aside for working (coding, testing, etc.). Goals and 
 | 1:00 p.m. | 4:00 p.m. | Hacking | Teams | |
 | 4:00 p.m. | Dinner | Hacking | Teams | |
 | Dinner | TBD | Hacking | Teams | |
+
+## Outcomes & Actions
+
+### Source Code Repositories
+
+The Nucleus code has been broken in to different repositories to enable building various components outside of Rocks, like the CLI which will be hosted on [PyPI](https://pypi.python.org/pypi). The nucleus-roll will pull down these repositories during build to create the packages for production deployment.
+
+* [nucleus-common](https://github.com/sdsc/nucleus-common) for shared models, data formats, etc.
+* [nucleus-cli](https://github.com/sdsc/nucleus-cli) has the command line client.
+* [nucleus-service](https://github.com/sdsc/nucleus-service) has the REST API and its web service, and the services for managing components (network, Slurm, etc.)
+* [nucleus-doc](https://github.com/sdsc/nucleus-doc) consolidates documentation from the other repos.
+
+### Actions
+
+See the issues for each repository.
