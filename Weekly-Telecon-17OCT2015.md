@@ -15,20 +15,22 @@
   - need for console redirection
   - requirements; i.e., front end horsepower
 
- * Development 
-  - 
+ * Development
+  - API needs node set 
+  - Client: CLI and web
+    + use pdsh-like regular expression vector list for hosts
+    + web: independent Django web app talking to API
+  - Power
   - Slurm
   - Console redirection
+  - IB testing and configuration
 
+ * Storage roll
+  - decouple storage applications from Rocks
 
- * Hardware status
-    - Front end up
-    - Dima working to stand up basic cluster
-    - Issues for discussion with Phil (KVM roll needs updating to latest CentOS)
-
- * API design
-  * Storage Roll
-    - Issues with database access (too many database connections?)
+ * Telecons with cluster projects
 
 ## Action Items ##
 
+ * Phil to meet with Gregor, Fugang, & Dima this week
+ * 
