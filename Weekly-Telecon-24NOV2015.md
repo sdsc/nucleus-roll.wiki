@@ -15,8 +15,8 @@
  * Development
   - Slurm (Trevor)
    + Per Dima, focus on execution inside of Slurm job
-  - Client
-  - Console redirection (Trevor)
+  - Console redirection (Trevor, Dima)
+   +  Give instructions to Gregor & Fugang once testable
 
 ## Action Items ##
 
