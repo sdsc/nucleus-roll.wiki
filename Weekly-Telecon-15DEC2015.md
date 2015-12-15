@@ -16,16 +16,18 @@
  * Logging of API calls via Apache logs, error handling
  * YubiKeys ordered
  * FIO testing to VM disk (Gregor, Fugang)
-  - Waiting 
+  - Waiting on VC for IU
  * Cluster installation
   - ISO handling; upload working with public image upload, need selection and attachment
- * Development
-  - Console redirection (Gregor, Fugang)
-   +  Integrate into client
-  - Slurm (Trevor)
+  - Need special keys
+ * Need superuser role in Nucleus to manage things
+ * Slurm (Trevor)
+  - Working via scripting and command line, ready to integrate into API
  * Network, VLANs (Christopher)
-  - Follow up with Daniel on scripting (get it checked in)
+  - Need switch:port:host map
+  - Need operational mapping
+  - Check in code, look for error handling and roll back
+ * Engagement
+  - Rick to follow up with Bob
 
 ## Action Items ##
-
- * Rick: order Yubikeys
